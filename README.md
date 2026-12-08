@@ -10,7 +10,7 @@
 ![Status](https://img.shields.io/badge/status-beta-171717?style=for-the-badge)
 ![Escopo](https://img.shields.io/badge/escopo-pessoal-171717?style=for-the-badge)
 ![Plataforma](https://img.shields.io/badge/plataforma-windows-171717?style=for-the-badge)
-![Versão](https://img.shields.io/badge/versão-0.9.3-171717?style=for-the-badge)
+![Versão](https://img.shields.io/badge/versão-0.9.5-171717?style=for-the-badge)
 ![Licença](https://img.shields.io/badge/licença-proprietária-171717?style=for-the-badge)
 ![Recife](https://img.shields.io/badge/Recife%20%C2%B7%20Brazil-171717?style=for-the-badge)
 
@@ -135,9 +135,9 @@ Este repositório é o canal público da G.W.E.N.: aqui ficam as **Releases** (i
 
 | **Versão** | **Foco** | **Situação** |
 |:---:|:---:|:---:|
-| V0.1 a V0.9.3 | launcher, sessões, pausa, saúde, dados locais, navegação em trilho, sessões em paralelo, tarefas, ambientes de uso, Releases públicas e canal de Issues | publicadas |
-| V0.9.4 | painel de administração e canal de testes, para aprovar versões antes de liberar | próxima |
-| V0.9.5 a V0.9.6 | visão geral das coleções, nova tela de tarefas, fluxos de tarefa por projeto e escrita no GitHub | planejadas |
+| V0.1 a V0.9.5 | launcher, sessões, pausa, saúde, dados locais, navegação em trilho, sessões em paralelo, tarefas, ambientes de uso, Releases públicas e canal de Issues, gravação offline e aviso de nuvem fora do ar | publicadas |
+| V0.9.6 | visão geral das coleções, nova tela de tarefas e correções | próxima |
+| V0.9.7 a V0.9.9 | ajustes do app e do site, fluxos de tarefa por projeto, escrita no GitHub e GitHub completo | planejadas |
 | V0.10 a V0.11 | clientes e pipeline, finanças e check-in de foco | planejadas, em beta fechado |
 | V0.12 | pronta para o público: política de privacidade, planos, site e lançamento | planejada |
 | V0.13 a V0.17 | calendário, sistemas, caderno, ideias e padrões de trabalho | planejadas |
